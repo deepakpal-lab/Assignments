@@ -4,16 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignment 12</title>
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px 12px;
+            text-align: left;
+        }
+    </style>
 </head>
 <body>
    
-    <table border="1" cellspacing="0" >
+    <table border="1" cellspacing="0" style="word-spacing: normal;">
         <caption>Student Marks</caption>
         <tr>
+           <thead>
             <th>Roll</th>
             <th>Name</th>
             <th>Marks</th>
-        </tr>
+        </tr></thead><tbody>
         <tr>
             <td>1</td>
             <td>Aman</td>
@@ -22,11 +33,13 @@
         <tr>
             <td>2</td>
             <td>Riya</td>
-            <td>90</td>
-        </tr>
+            <td>92</td>
+        </tr></tbody>
+        <tfoot>
         <tr>
             <td colspan="2">Average</td>
-            <td>88.5</td>
-        </tr></table>
+            <td>87.5</td>
+        </tr></tfoot>
+    </table>
 </body>
 </html>
